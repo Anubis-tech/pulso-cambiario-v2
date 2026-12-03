@@ -9,7 +9,7 @@
   "bancos": {
    "atrasado": false,
    "nombre": "Tipo de cambio por banco",
-   "ultimo_dato_utc": "2026-12-02T03:59:00Z"
+   "ultimo_dato_utc": "2026-12-03T03:59:00Z"
   },
   "itcr": {
    "atrasado": false,
@@ -24,17 +24,17 @@
   "reservas": {
    "atrasado": false,
    "nombre": "Reservas internacionales",
-   "ultimo_dato_utc": "2026-11-21T03:59:00Z"
+   "ultimo_dato_utc": "2026-11-28T03:59:00Z"
   },
   "tco": {
    "atrasado": false,
    "nombre": "Tipo de cambio oficial (TCO)",
-   "ultimo_dato_utc": "2026-12-03T03:59:00Z"
+   "ultimo_dato_utc": "2026-12-04T03:59:00Z"
   },
   "usdt": {
    "atrasado": false,
    "nombre": "Dólar paralelo (Binance P2P)",
-   "ultimo_dato_utc": "2026-12-02T10:58:35Z"
+   "ultimo_dato_utc": "2026-12-03T13:15:07Z"
   }
  },
  "fuentes": {
@@ -42,51 +42,51 @@
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-10-21T22:46:56Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-02T10:58:44Z",
-   "ultimo_ok": "2026-12-02T10:58:44Z"
+   "ultimo_intento": "2026-12-03T13:15:24Z",
+   "ultimo_ok": "2026-12-03T13:15:24Z"
   },
   "banks": {
    "fallas_seguidas": 0,
-   "ultimo_cambio": "2026-12-02T10:58:37Z",
+   "ultimo_cambio": "2026-12-03T13:15:10Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-02T10:58:37Z",
-   "ultimo_ok": "2026-12-02T10:58:37Z"
+   "ultimo_intento": "2026-12-03T13:15:10Z",
+   "ultimo_ok": "2026-12-03T13:15:10Z"
   },
   "itcr": {
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-11-23T23:54:59Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-02T10:58:51Z",
-   "ultimo_ok": "2026-12-02T10:58:51Z"
+   "ultimo_intento": "2026-12-03T13:15:28Z",
+   "ultimo_ok": "2026-12-03T13:15:28Z"
   },
   "noticias": {
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-12-02T10:58:52Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-02T10:58:52Z",
-   "ultimo_ok": "2026-12-02T10:58:52Z"
+   "ultimo_intento": "2026-12-03T13:15:29Z",
+   "ultimo_ok": "2026-12-03T13:15:29Z"
   },
   "reservas": {
    "fallas_seguidas": 0,
-   "ultimo_cambio": "2026-11-25T22:23:51Z",
+   "ultimo_cambio": "2026-12-03T13:15:21Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-02T10:58:42Z",
-   "ultimo_ok": "2026-12-02T10:58:42Z"
+   "ultimo_intento": "2026-12-03T13:15:21Z",
+   "ultimo_ok": "2026-12-03T13:15:21Z"
   },
   "tco": {
    "fallas_seguidas": 0,
-   "ultimo_cambio": "2026-12-02T10:58:35Z",
+   "ultimo_cambio": "2026-12-03T13:15:08Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-02T10:58:35Z",
-   "ultimo_ok": "2026-12-02T10:58:35Z"
+   "ultimo_intento": "2026-12-03T13:15:08Z",
+   "ultimo_ok": "2026-12-03T13:15:08Z"
   },
   "usdt": {
    "fallas_seguidas": 0,
-   "ultimo_cambio": "2026-12-02T10:58:35Z",
+   "ultimo_cambio": "2026-12-03T13:15:07Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-02T10:58:35Z",
-   "ultimo_ok": "2026-12-02T10:58:35Z"
+   "ultimo_intento": "2026-12-03T13:15:07Z",
+   "ultimo_ok": "2026-12-03T13:15:07Z"
   }
  },
- "ultima_corrida": "2026-12-02T10:58:52Z"
+ "ultima_corrida": "2026-12-03T13:15:29Z"
 }
