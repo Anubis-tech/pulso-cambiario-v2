@@ -34,7 +34,7 @@
   "usdt": {
    "atrasado": false,
    "nombre": "Dólar paralelo (Binance P2P)",
-   "ultimo_dato_utc": "2026-12-19T21:54:35Z"
+   "ultimo_dato_utc": "2026-12-20T00:30:26Z"
   }
  },
  "fuentes": {
@@ -77,16 +77,16 @@
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-12-19T08:37:50Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-19T21:54:35Z",
-   "ultimo_ok": "2026-12-19T21:54:35Z"
+   "ultimo_intento": "2026-12-20T00:30:26Z",
+   "ultimo_ok": "2026-12-20T00:30:26Z"
   },
   "usdt": {
    "fallas_seguidas": 0,
-   "ultimo_cambio": "2026-12-19T21:54:35Z",
+   "ultimo_cambio": "2026-12-20T00:30:26Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-19T21:54:35Z",
-   "ultimo_ok": "2026-12-19T21:54:35Z"
+   "ultimo_intento": "2026-12-20T00:30:26Z",
+   "ultimo_ok": "2026-12-20T00:30:26Z"
   }
  },
- "ultima_corrida": "2026-12-19T21:54:50Z"
+ "ultima_corrida": "2026-12-20T00:30:26Z"
 }
