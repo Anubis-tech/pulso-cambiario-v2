@@ -34,7 +34,7 @@
   "usdt": {
    "atrasado": false,
    "nombre": "Dólar paralelo (Binance P2P)",
-   "ultimo_dato_utc": "2026-12-27T15:31:58Z"
+   "ultimo_dato_utc": "2026-12-27T20:03:16Z"
   }
  },
  "fuentes": {
@@ -42,51 +42,51 @@
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-12-08T23:35:19Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-27T15:32:06Z",
-   "ultimo_ok": "2026-12-27T15:32:06Z"
+   "ultimo_intento": "2026-12-27T20:03:28Z",
+   "ultimo_ok": "2026-12-27T20:03:28Z"
   },
   "banks": {
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-12-25T07:26:47Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-27T15:32:00Z",
-   "ultimo_ok": "2026-12-27T15:32:00Z"
+   "ultimo_intento": "2026-12-27T20:03:18Z",
+   "ultimo_ok": "2026-12-27T20:03:18Z"
   },
   "itcr": {
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-12-17T23:06:30Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-27T15:32:10Z",
-   "ultimo_ok": "2026-12-27T15:32:10Z"
+   "ultimo_intento": "2026-12-27T20:03:32Z",
+   "ultimo_ok": "2026-12-27T20:03:32Z"
   },
   "noticias": {
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-12-27T08:17:59Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-27T15:32:10Z",
-   "ultimo_ok": "2026-12-27T15:32:10Z"
+   "ultimo_intento": "2026-12-27T20:03:33Z",
+   "ultimo_ok": "2026-12-27T20:03:33Z"
   },
   "reservas": {
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-12-23T20:54:24Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-27T15:32:05Z",
-   "ultimo_ok": "2026-12-27T15:32:05Z"
+   "ultimo_intento": "2026-12-27T20:03:26Z",
+   "ultimo_ok": "2026-12-27T20:03:26Z"
   },
   "tco": {
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-12-27T08:17:46Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-27T15:31:58Z",
-   "ultimo_ok": "2026-12-27T15:31:58Z"
+   "ultimo_intento": "2026-12-27T20:03:16Z",
+   "ultimo_ok": "2026-12-27T20:03:16Z"
   },
   "usdt": {
    "fallas_seguidas": 0,
-   "ultimo_cambio": "2026-12-27T15:31:58Z",
+   "ultimo_cambio": "2026-12-27T20:03:16Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-27T15:31:58Z",
-   "ultimo_ok": "2026-12-27T15:31:58Z"
+   "ultimo_intento": "2026-12-27T20:03:16Z",
+   "ultimo_ok": "2026-12-27T20:03:16Z"
   }
  },
- "ultima_corrida": "2026-12-27T15:32:10Z"
+ "ultima_corrida": "2026-12-27T20:03:33Z"
 }
