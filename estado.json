@@ -19,7 +19,7 @@
   "noticias": {
    "atrasado": false,
    "nombre": "Titulares de prensa",
-   "ultimo_dato_utc": "2026-12-30T20:20:00Z"
+   "ultimo_dato_utc": "2026-12-31T12:07:00Z"
   },
   "reservas": {
    "atrasado": false,
@@ -34,7 +34,7 @@
   "usdt": {
    "atrasado": false,
    "nombre": "Dólar paralelo (Binance P2P)",
-   "ultimo_dato_utc": "2026-12-31T11:27:35Z"
+   "ultimo_dato_utc": "2026-12-31T18:56:45Z"
   }
  },
  "fuentes": {
@@ -42,51 +42,51 @@
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-12-28T23:49:25Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-31T11:27:45Z",
-   "ultimo_ok": "2026-12-31T11:27:45Z"
+   "ultimo_intento": "2026-12-31T18:56:54Z",
+   "ultimo_ok": "2026-12-31T18:56:54Z"
   },
   "banks": {
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-12-31T11:27:37Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-31T11:27:37Z",
-   "ultimo_ok": "2026-12-31T11:27:37Z"
+   "ultimo_intento": "2026-12-31T18:56:47Z",
+   "ultimo_ok": "2026-12-31T18:56:47Z"
   },
   "itcr": {
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-12-17T23:06:30Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-31T11:27:48Z",
-   "ultimo_ok": "2026-12-31T11:27:48Z"
+   "ultimo_intento": "2026-12-31T18:56:57Z",
+   "ultimo_ok": "2026-12-31T18:56:57Z"
   },
   "noticias": {
    "fallas_seguidas": 0,
-   "ultimo_cambio": "2026-12-31T03:26:53Z",
+   "ultimo_cambio": "2026-12-31T18:56:58Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-31T11:27:49Z",
-   "ultimo_ok": "2026-12-31T11:27:49Z"
+   "ultimo_intento": "2026-12-31T18:56:58Z",
+   "ultimo_ok": "2026-12-31T18:56:58Z"
   },
   "reservas": {
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-12-30T22:53:56Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-31T11:27:43Z",
-   "ultimo_ok": "2026-12-31T11:27:43Z"
+   "ultimo_intento": "2026-12-31T18:56:52Z",
+   "ultimo_ok": "2026-12-31T18:56:52Z"
   },
   "tco": {
    "fallas_seguidas": 0,
    "ultimo_cambio": "2026-12-31T11:27:36Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-31T11:27:36Z",
-   "ultimo_ok": "2026-12-31T11:27:36Z"
+   "ultimo_intento": "2026-12-31T18:56:45Z",
+   "ultimo_ok": "2026-12-31T18:56:45Z"
   },
   "usdt": {
    "fallas_seguidas": 0,
-   "ultimo_cambio": "2026-12-31T11:27:35Z",
+   "ultimo_cambio": "2026-12-31T18:56:45Z",
    "ultimo_error": null,
-   "ultimo_intento": "2026-12-31T11:27:35Z",
-   "ultimo_ok": "2026-12-31T11:27:35Z"
+   "ultimo_intento": "2026-12-31T18:56:45Z",
+   "ultimo_ok": "2026-12-31T18:56:45Z"
   }
  },
- "ultima_corrida": "2026-12-31T11:27:49Z"
+ "ultima_corrida": "2026-12-31T18:56:58Z"
 }
